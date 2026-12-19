@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171d2b">
+  <title>RMR DINO RUN</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="app">
+
+    <header class="topbar">
+      <a class="logo" href="#">
+        <span class="logo-icon">R</span>
+        <span>RMR<span class="logo-light">DINO</span></span>
+      </a>
+
+      <div class="top-label">
+        <span class="status-dot"></span>
+        OFFLINE GAME
+      </div>
+
+      <button class="sound-btn" id="soundBtn" aria-label="Sound">
+        <span id="soundIcon">♪</span>
+      </button>
+    </header>
+
+    <section class="game-section">
+
+      <div class="game-heading">
+        <div>
+          <p class="eyebrow">ENDLESS ADVENTURE</p>
+          <h1>DINO <span>RUN</span></h1>
+        </div>
+
+        <div class="best-score">
+          <span>BEST SCORE</span>
+          <strong id="bestScore">00000</strong>
+        </div>
+      </div>
+
+      <div class="game-box">
+
+        <div class="game-hud">
+          <div class="hud-item">
+            <span class="hud-icon">🏆</span>
+            <div>
+              <small>SCORE</small>
+              <strong id="score">00000</strong>
+            </div>
+          </div>
+
+          <div class="hud-item speed-hud">
+            <span class="hud-icon">⚡</span>
+            <div>
+              <small>SPEED</small>
+              <strong id="speed">1.0x</strong>
+            </div>
+          </div>
+        </div>
+
+        <canvas id="gameCanvas"></canvas>
+
+        <div class="overlay" id="overlay">
+          <div class="game-card">
+            <div class="dino-icon">🦖</div>
+            <p class="card-label" id="cardLabel">WELCOME TO</p>
+            <h2 id="cardTitle">DINO RUN</h2>
+            <p id="cardDescription">
+              Run through the desert and beat your best score!
+            </p>
+
+            <button id="startBtn" class="play-btn">
+              <span>▶</span> START GAME
+            </button>
+
+            <p class="keyboard-hint">
+              SPACE / ↑ TO JUMP
+            </p>
+          </div>
+        </div>
+
+        <div class="mobile-controls">
+          <button id="jumpBtn">JUMP ↑</button>
+        </div>
+
+      </div>
+
+      <div class="bottom-info">
+        <span>🎮 SPACE / ARROW UP — JUMP</span>
+        <span>ESC — PAUSE</span>
+        <span>R — RESTART</span>
+      </div>
+
+    </section>
+
+    <footer>
+      <span>© 2026 RMR DINO RUN</span>
+      <span>MADE FOR FUN <span class="footer-heart">♥</span></span>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
